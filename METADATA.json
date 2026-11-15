@@ -122,7 +122,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "64.15 MB",
         "dataset_size_bytes": 67270118,
-        "dataset_file_count": 480
+        "dataset_file_count": 480,
+        "annotated": true
       },
       "validation": {
         "n_images": 180,
@@ -131,7 +132,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "46.83 MB",
         "dataset_size_bytes": 49105949,
-        "dataset_file_count": 360
+        "dataset_file_count": 360,
+        "annotated": true
       },
       "testing": {
         "n_images": 180,
@@ -140,9 +142,11 @@
         "annotation_coverage": 1.0,
         "dataset_size": "53.13 MB",
         "dataset_size_bytes": 55713884,
-        "dataset_file_count": 360
+        "dataset_file_count": 360,
+        "annotated": true
       }
-    }
+    },
+    "n_images_in_annotated_splits": 600
   },
   "geographic_coverage": {
     "countries": [
@@ -153,27 +157,42 @@
         "annotation_coverage": 1.0
       }
     ],
-    "temporal_scope": "Published 2020, with cited supporting works from 2018-2019"
+    "temporal_scope": "Published 2020 (ECCV 2020 Workshops), with foundational stereo road-reconstruction works from 2018-2020"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks distributed with the source Pothole-600 release",
+    "annotation_quality": "Pixel-level binary pothole masks distributed with the Pothole-600 release across 240 training, 180 validation, and 180 testing pairs (testing split includes 6 duplicate RGB image pairs 0031/0092, 0036/0140, 0038/0101, 0055/0114, 0080/0119, and 0093/0117 with slightly differing masks)",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset"
   },
   "authors": [
     {
       "name": "Rui Fan",
-      "affiliation": "University of Bristol",
+      "affiliation": "University of California San Diego, La Jolla, CA, USA; Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Hong Kong; Visual Information Group, University of Bristol, Bristol, UK",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Hengli Wang",
+      "affiliation": "HKUST Robotics Institute, The Hong Kong University of Science and Technology, Hong Kong",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Mohammud J. Bocus",
+      "affiliation": "Department of Electrical and Electronic Engineering, University of Bristol, Bristol, UK",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Ming Liu",
+      "affiliation": "HKUST Robotics Institute, The Hong Kong University of Science and Technology, Hong Kong",
       "role": "Dataset Creator"
     },
     {
       "name": "Xiao Ai",
-      "affiliation": "University of Bristol",
+      "affiliation": "Quantum Technology Enterprise Centre, University of Bristol, Bristol, UK",
       "role": "Dataset Creator"
     },
     {
       "name": "Naim Dahnoun",
-      "affiliation": "University of Bristol",
+      "affiliation": "Department of Electrical and Electronic Engineering, University of Bristol, Bristol, UK",
       "role": "Dataset Creator"
     }
   ],
@@ -181,11 +200,11 @@
   "links": {
     "github": "https://github.com/large-road-damage-datalake/pothole600-segmentation",
     "download": "https://sites.google.com/view/pothole-600/dataset#h.hfq3mg1r7l4l",
-    "paper": "https://ieeexplore.ieee.org/abstract/document/8300645",
+    "paper": "https://doi.org/10.1007/978-3-030-66823-5_17",
     "homepage": "https://sites.google.com/view/pothole-600"
   },
   "citation": {
-    "bibtex": "@article{fan2018roadsurface3d,\n  title = {Road surface 3D reconstruction based on dense subpixel disparity map estimation},\n  author = {Fan, R. and Ai, X. and Dahnoun, N.},\n  journal = {IEEE Transactions on Image Processing},\n  year = {2018},\n  url = {https://ieeexplore.ieee.org/abstract/document/8300645}\n}\n\n@article{fan2019pothole,\n  title = {Pothole detection based on disparity transformation and road surface modeling},\n  author = {Fan, R. and Ozgunalp, U. and Hosking, B. and Liu, M. and Pitas, I.},\n  journal = {IEEE Transactions on Image Processing},\n  year = {2019},\n  url = {https://ieeexplore.ieee.org/abstract/document/8809907}\n}\n\n@article{fan2019roaddamage,\n  title = {Road damage detection based on unsupervised disparity map segmentation},\n  author = {Fan, R. and Liu, M.},\n  journal = {IEEE Transactions on Intelligent Transportation Systems},\n  year = {2019},\n  url = {https://ieeexplore.ieee.org/abstract/document/8890001}\n}"
+    "bibtex": "@inproceedings{fan2020welearn,\n  title = {We Learn Better Road Pothole Detection: From Attention Aggregation to Adversarial Domain Adaptation},\n  author = {Fan, Rui and Wang, Hengli and Bocus, Mohammud J. and Liu, Ming},\n  booktitle = {Computer Vision -- ECCV 2020 Workshops},\n  series = {Lecture Notes in Computer Science},\n  volume = {12538},\n  pages = {285--300},\n  year = {2020},\n  doi = {10.1007/978-3-030-66823-5_17},\n  url = {https://doi.org/10.1007/978-3-030-66823-5_17}\n}\n\n@article{fan2018roadsurface3d,\n  title = {Road Surface 3D Reconstruction Based on Dense Subpixel Disparity Map Estimation},\n  author = {Fan, Rui and Ai, Xiao and Dahnoun, Naim},\n  journal = {IEEE Transactions on Image Processing},\n  volume = {27},\n  number = {6},\n  pages = {3025--3035},\n  year = {2018},\n  doi = {10.1109/TIP.2018.2808770},\n  url = {https://ieeexplore.ieee.org/abstract/document/8300645}\n}\n\n@article{fan2020pothole,\n  title = {Pothole Detection Based on Disparity Transformation and Road Surface Modeling},\n  author = {Fan, Rui and Ozgunalp, Umar and Hosking, Brett and Liu, Ming and Pitas, Ioannis},\n  journal = {IEEE Transactions on Image Processing},\n  volume = {29},\n  pages = {897--908},\n  year = {2020},\n  doi = {10.1109/TIP.2019.2933750},\n  url = {https://ieeexplore.ieee.org/abstract/document/8809907}\n}\n\n@article{fan2020roaddamage,\n  title = {Road Damage Detection Based on Unsupervised Disparity Map Segmentation},\n  author = {Fan, Rui and Liu, Ming},\n  journal = {IEEE Transactions on Intelligent Transportation Systems},\n  volume = {21},\n  number = {11},\n  pages = {4906--4911},\n  year = {2020},\n  doi = {10.1109/TITS.2019.2947206},\n  url = {https://ieeexplore.ieee.org/abstract/document/8890001}\n}"
   },
   "tags": [
     "segmentation",
@@ -197,9 +216,9 @@
   ],
   "source_publication": {
     "dataset_doi": "Not provided",
-    "article_doi": "10.1109/TIP.2018.2808770",
-    "article_title": "Road Surface 3D Reconstruction Based on Dense Subpixel Disparity Map Estimation",
-    "journal": "IEEE Transactions on Image Processing",
-    "year": 2018
+    "article_doi": "10.1007/978-3-030-66823-5_17",
+    "article_title": "We Learn Better Road Pothole Detection: From Attention Aggregation to Adversarial Domain Adaptation",
+    "journal": "Computer Vision -- ECCV 2020 Workshops (LNCS 12538)",
+    "year": 2020
   }
 }
