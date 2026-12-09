@@ -19,7 +19,7 @@
       "primary_task": "segmentation",
       "task_subtype": "semantic_segmentation"
     },
-    "label_taxonomy_version": "road_damage_v2.1",
+    "label_taxonomy_version": "road_damage_v2.2",
     "segmentation_type": "semantic_segmentation",
     "task_subtype": "semantic_segmentation"
   },
@@ -64,16 +64,27 @@
           "description": "Pothole-600 class: pothole",
           "color": "#294F71",
           "canonical_name": "pothole",
-          "source_labels": [
-            "pothole"
-          ],
-          "instances": 620
+          "instances": 620,
+          "source_values": [
+            255
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "mask_pixel_value",
+        "read_as": "grayscale_8bit",
+        "non_class_values": [
+          {
+            "value": 0,
+            "name": "background",
+            "canonical_name": "background"
+          }
+        ]
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "pothole",
@@ -86,14 +97,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "pothole"
+          "Pothole"
         ],
         "source_labels": [
           "pothole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       }
