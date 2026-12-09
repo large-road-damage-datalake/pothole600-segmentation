@@ -13,9 +13,9 @@
   "z": [
     [
       0,
-      580,
+      581,
       18,
-      2
+      1
     ]
   ],
   "description": "Value = number of images where class has exactly x objects."

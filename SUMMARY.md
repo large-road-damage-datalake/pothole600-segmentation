@@ -4,7 +4,7 @@
 - Source dataset: Pothole-600
 - Task: segmentation
 - Image count: 600
-- Annotation count: 622
+- Annotation count: 620
 - Class setup: 1 (pothole)
 
 Supporting references:

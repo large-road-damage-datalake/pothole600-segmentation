@@ -4,7 +4,7 @@
     "id": "pothole600-segmentation",
     "name": "Pothole-600",
     "short_name": "pothole600-seg",
-    "description": "Segmentation packaging of Pothole-600 with pixel-level pothole masks for top-down road-surface imagery.",
+    "description": "Pothole-600 is a pothole segmentation dataset with pixel-level pothole masks on top-down road-surface images captured with a stereo camera.",
     "year": 2020
   },
   "project_context": {
@@ -67,7 +67,7 @@
           "source_labels": [
             "pothole"
           ],
-          "instances": 622
+          "instances": 620
         }
       ]
     }
@@ -104,15 +104,15 @@
   },
   "statistics": {
     "n_images": 600,
-    "n_annotations": 622,
+    "n_annotations": 620,
     "n_images_with_annotations": 600,
-    "average_annotations_per_image": 1.0366666666666666,
+    "average_annotations_per_image": 1.0333333333333334,
     "dataset_size": "164.12 MB",
     "dataset_size_bytes": 172089951,
     "dataset_file_count": 1200,
     "image_format": "png_masks",
     "class_distribution": {
-      "pothole": 622
+      "pothole": 620
     },
     "split": {
       "training": {
@@ -160,7 +160,7 @@
     "temporal_scope": "Published 2020 (ECCV 2020 Workshops), with foundational stereo road-reconstruction works from 2018-2020"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level binary pothole masks distributed with the Pothole-600 release across 240 training, 180 validation, and 180 testing pairs (testing split includes 6 duplicate RGB image pairs 0031/0092, 0036/0140, 0038/0101, 0055/0114, 0080/0119, and 0093/0117 with slightly differing masks)",
+    "annotation_quality": "Pixel-level binary pothole masks distributed with the Pothole-600 release across 240 training, 180 validation, and 180 testing pairs",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published research dataset"
   },

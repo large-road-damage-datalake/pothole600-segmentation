@@ -10,9 +10,9 @@
     [
       "pothole",
       600,
-      622,
-      1.0367,
-      6.6675
+      620,
+      1.0333,
+      6.7538
     ]
   ],
   "description": "Images column counts images containing at least one object of class.",
