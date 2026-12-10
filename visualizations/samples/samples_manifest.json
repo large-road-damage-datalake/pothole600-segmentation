@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/training/images\\0114.png",
+      "source": "0114.png",
       "classes": [
         "pothole"
       ],
@@ -28,7 +28,7 @@
     },
     {
       "file": "sample_02_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/training/images\\0025.png",
+      "source": "0025.png",
       "classes": [
         "pothole"
       ],
@@ -54,7 +54,7 @@
     },
     {
       "file": "sample_03_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/testing/images\\0029.png",
+      "source": "0029.png",
       "classes": [
         "pothole"
       ],
@@ -80,7 +80,7 @@
     },
     {
       "file": "sample_04_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/testing/images\\0002.png",
+      "source": "0002.png",
       "classes": [
         "pothole"
       ],
@@ -106,7 +106,7 @@
     },
     {
       "file": "sample_05_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/testing/images\\0159.png",
+      "source": "0159.png",
       "classes": [
         "pothole"
       ],
@@ -132,7 +132,7 @@
     },
     {
       "file": "sample_06_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/testing/images\\0050.png",
+      "source": "0050.png",
       "classes": [
         "pothole"
       ],
@@ -158,7 +158,7 @@
     },
     {
       "file": "sample_07_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/testing/images\\0012.png",
+      "source": "0012.png",
       "classes": [
         "pothole"
       ],
@@ -184,7 +184,7 @@
     },
     {
       "file": "sample_08_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/testing/images\\0049.png",
+      "source": "0049.png",
       "classes": [
         "pothole"
       ],
@@ -210,7 +210,7 @@
     },
     {
       "file": "sample_09_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/validation/images\\0065.png",
+      "source": "0065.png",
       "classes": [
         "pothole"
       ],
@@ -236,7 +236,7 @@
     },
     {
       "file": "sample_10_c1_pothole.png",
-      "source": "D:/PhD/Datasets/segmentation/pothole600/testing/images\\0163.png",
+      "source": "0163.png",
       "classes": [
         "pothole"
       ],
